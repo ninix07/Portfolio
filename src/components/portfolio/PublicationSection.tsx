@@ -44,7 +44,10 @@ const PublicationSection = () => {
                 <div className="lg:col-span-1">
                   <div className="mb-4 flex items-center gap-3">
                     <FileText className="h-5 w-5 flex-shrink-0 text-ink-600" aria-hidden="true" />
-                    <p className="text-sm leading-relaxed text-ink-600">{pub.conference}</p>
+                    {
+                    pub.preprint? (<p className = " rounded-full bg-red-600 px-3 py-1 text-xs font-semibold text-white"> Preprint </p>): 
+                    (<p className="text-sm leading-relaxed text-ink-600">{pub.conference}</p>)
+                    }
                   </div>
                   <a
                     href={pub.paperUrl}

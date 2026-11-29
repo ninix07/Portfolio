@@ -158,6 +158,16 @@ export const CERTIFICATIONS: Certification[] = [
 //==========================================
 
 export const PUBLICATIONS: Publication[] = [
+     {
+     title: "NEP-TB-1.1K: A finding-level benchmark and comparative evaluation of modern deep learning detectors for tuberculosis-related radiographic findings on chest X-ray",
+     conference: "Under Review at Scientif Reports",
+   year: "2026",
+     preprint: true,
+     type: "Journal Submission",
+     description: "NEP-TB-1.1K is an expert-curated benchmark of 1,034 frontal chest X-rays with 1,735 bounding boxes for two TB-related findings, airspace opacity and pleural effusion. The paper compares four detectors YOLOv12, RT-DETR, Faster R-CNN, and SSD-MobileNet in the curated dataset.",
+     keywords: ["Medical Imaging", "Computer Aided Diagnosis", "CXR", "Chest X-ray"],
+     paperUrl: "https://www.researchsquare.com/article/rs-11404289/v1", // Add the actual link to the paper
+  },
  
   {
      title: "MIDAS: Adaptive Proxy Middleware for Mitigating Metadata Hotspots in HPC I/O at Scale",
@@ -177,7 +187,8 @@ export const PUBLICATIONS: Publication[] = [
     keywords: ["Computer Vision", "Reinforcement Learning", "Traffic Control", "Smart Cities"],
     paperUrl: "https://ieeexplore.ieee.org/document/10307312", // Add the actual link to the paper
 
-  }
+  },
+  
 ];
 
 // ==========================================
