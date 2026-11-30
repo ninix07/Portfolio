@@ -1,7 +1,7 @@
 import { ExternalLink, FileText } from "lucide-react";
 import { motion } from "framer-motion";
-import { PUBLICATIONS } from "./constants";
-import { RULE_PATH_D } from "./heroConstants";
+import { PUBLICATIONS } from "./constants/publication";
+import { RULE_PATH_D } from "./constants/heroConstants";
 import ChalkFrame from "./ChalkFrame";
 
 const PublicationSection = () => {

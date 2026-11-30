@@ -16,7 +16,7 @@ import {
   STAGGER_CONTAINER_VARIANTS,
   FADE_IN_UP_VARIANTS,
   STYLES,
-} from "./heroConstants";
+} from "./constants/heroConstants";
 
 // =========================================
 // MEMOIZED SUB-COMPONENTS

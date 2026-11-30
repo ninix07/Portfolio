@@ -1,7 +1,7 @@
 import { Linkedin, Github } from "lucide-react";
 import { motion } from "framer-motion";
 import ChalkFrame from "./ChalkFrame";
-import { RULE_PATH_D } from "./heroConstants";
+import { RULE_PATH_D } from "./constants/heroConstants";
 
 const ContactSection = () => {
   return (

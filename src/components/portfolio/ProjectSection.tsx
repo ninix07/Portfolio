@@ -1,7 +1,7 @@
 import { Github, Star, TrendingUp, BookOpen, Code } from "lucide-react";
 import { motion, Variants } from "framer-motion";
 import ChalkFrame from "./ChalkFrame";
-import { RULE_PATH_D } from "./heroConstants";
+import { RULE_PATH_D } from "./constants/heroConstants";
 
 // Assuming you have these assets imported
 import autoffic from "@/assets/projects/autoffic.jpg";

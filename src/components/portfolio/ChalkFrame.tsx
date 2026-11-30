@@ -1,4 +1,4 @@
-import { EDGE_WOBBLE_H, EDGE_WOBBLE_V } from "./heroConstants";
+import { EDGE_WOBBLE_H, EDGE_WOBBLE_V } from "./constants/heroConstants";
 
 interface ChalkFrameProps {
   variant?: "card" | "button";

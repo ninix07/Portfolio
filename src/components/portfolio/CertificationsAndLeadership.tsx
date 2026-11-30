@@ -1,7 +1,7 @@
 import { BookOpen } from "lucide-react";
 import { motion } from "framer-motion";
-import { RULE_PATH_D } from "./heroConstants";
-import { CERTIFICATIONS } from "./constants";
+import { RULE_PATH_D } from "./constants/heroConstants";
+import { CERTIFICATIONS } from "./constants/certification";
 
 const CertificationsAndLeadership = () => {
     return (

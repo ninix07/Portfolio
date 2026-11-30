@@ -1,5 +1,5 @@
 import { motion, Variants } from "framer-motion";
-import { RULE_PATH_D } from "./heroConstants";
+import { RULE_PATH_D } from "./constants/heroConstants";
 import {
   // Main Categories
   Brain, Laptop, Rocket, Settings,
@@ -12,8 +12,6 @@ import {
   // Tools & Ecosystem
   BookOpen, Terminal, Figma, Send
 } from "lucide-react";
-
-// --- Data is perfectly fine, no changes needed here ---
 const skillCategories = [
   {
     title: "AI & Research",
